@@ -11,7 +11,7 @@ picture is painted by a small vector rasteriser in this file
 alphabet for the lettering) at twice the final size, then box
 down-sampled to 1024x1024 so every edge is anti-aliased.  The PNG is
 encoded with zlib.  Everything is deterministic: repeated runs
-produce byte-identical output.
+produce byte-identical output (1024x1024, well under the 1 MiB cap).
 
 Design: a round embroidered sleeve patch.  A navy lettering band
 carries NIGHT SHIFT over the top and OPERATOR under the bottom in
